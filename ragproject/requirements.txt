@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-community
+sentence-transformers
+chromadb
+scikit-learn
+pypdf
+pymupdf
+langchain-openai>=0.2.0
+openai

@@ -1,0 +1,7 @@
+{
+    "LANGCHAIN_TRACING_V2": "true",
+    "LANGCHAIN_API_KEY": "****",
+    "LANGCHAIN_PROJECT": "myfirstproject",
+    "OPENAI_API_KEY": "********",
+    "OPENAI_API_BASE": "https://aibe.mygreatlearning.com/openai/v1"
+}
